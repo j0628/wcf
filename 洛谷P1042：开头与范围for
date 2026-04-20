@@ -1,0 +1,12 @@
+几乎每个 ICPC 选手的代码开头都是：
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    // ...
+}
+范围for循环
+for(char ch:v){}-->for (auto it = v.begin(); it != v.end(); ++it) { char ch = *it; }
